@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Screen Meter",
+    "slug": "screen-meter",
+    "scheme": "screenmeter",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tonynv.screenmeter",
+      "deploymentTarget": "16.0",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "entitlements": {
+        "com.apple.developer.family-controls": true,
+        "com.apple.security.application-groups": [
+          "group.com.tonynv.screenmeter"
+        ]
+      },
+      "appleTeamId": "KZWKV6U343"
+    },
+    "android": {
+      "package": "com.tonynv.screenmeter",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF4E8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@bacons/apple-targets"
+    ],
+    "extra": {
+      "apiUrl": "http://localhost:8090",
+      "testMemberId": 3
+    }
+  }
+}

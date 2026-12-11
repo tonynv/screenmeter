@@ -1,0 +1,9 @@
+node_modules/
+app/.expo/
+app/dist/
+app/ios/
+app/android/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
