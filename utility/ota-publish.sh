@@ -42,6 +42,9 @@ cd "$ROOT/app"
 say "installing JS packages and generating the iOS project"
 npm ci --no-audit --no-fund >/dev/null
 CI=1 npx expo prebuild --platform ios --no-install --clean >/dev/null
+# Prebuild writes a fixed CFBundleVersion of 1; take it from the build setting so the app, its extensions and the
+# install manifest all carry this run's build number.
+/usr/libexec/PlistBuddy -c 'Set :CFBundleVersion $(CURRENT_PROJECT_VERSION)' ios/ScreenMeter/Info.plist
 (cd ios && pod install >/dev/null)
 
 say "archiving $VERSION ($BUILD), talking to https://$HOST:$TLS_PORT"
