@@ -4,7 +4,7 @@ module.exports = (config) => ({
   type: 'shield-config',
   displayName: 'Screen Meter Shield',
   bundleIdentifier: '.shield-config',
-  deploymentTarget: '16.0',
+  deploymentTarget: '16.4',
   entitlements: {
     'com.apple.developer.family-controls': true,
     'com.apple.security.application-groups': config.ios.entitlements['com.apple.security.application-groups'],

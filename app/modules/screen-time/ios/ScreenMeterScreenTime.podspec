@@ -5,7 +5,7 @@ Pod::Spec.new do |s|
   s.author         = ''
   s.homepage       = 'https://screenmeter.app'
   s.license        = { :type => 'Proprietary' }
-  s.platforms      = { :ios => '16.0' }
+  s.platforms      = { :ios => '16.4' }
   s.source         = { git: '' }
   s.static_framework = true
   s.dependency 'ExpoModulesCore'
